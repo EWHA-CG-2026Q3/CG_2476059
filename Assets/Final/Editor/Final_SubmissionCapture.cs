@@ -15,7 +15,7 @@ using UnityEngine.SceneManagement;
 [InitializeOnLoad]
 public static class Final_SubmissionCapture
 {
-    const string D="Library/Final_Submit_20261212/", O="Submissions/Final_20261212/";
+    const string D="Library/Final_Submit_InkFix_20261212/", O="Submissions/Final_20261212_InkFix/";
     static RecorderController recorder;
     static bool recording,previousBackground;
     static string last;
@@ -53,7 +53,7 @@ public static class Final_SubmissionCapture
         var movie=ScriptableObject.CreateInstance<ImageRecorderSettings>();movie.Enabled=true;
         movie.OutputFormat=ImageRecorderSettings.ImageRecorderOutputFormat.JPEG;movie.JpegQuality=95;
         movie.CaptureAlpha=false;movie.imageInputSettings=new GameViewInputSettings{OutputWidth=1920,OutputHeight=1080};
-        string path="Library/Final_Submit_20261212/Frames_"+DateTime.Now.ToString("HHmmss")+"/Frame_";
+        string path="Library/Final_Submit_InkFix_20261212/Frames_"+DateTime.Now.ToString("HHmmss")+"/Frame_";
         movie.OutputFile=Path.GetFullPath(path)+DefaultWildcard.Frame;settings.AddRecorderSettings(movie);settings.SetRecordModeToFrameInterval(0,3599);settings.FrameRate=30;settings.FrameRatePlayback=FrameRatePlayback.Constant;settings.CapFrameRate=false;
         overview=detail=end=false;recorder=new RecorderController(settings);recorder.PrepareRecording();recording=recorder.StartRecording();lastFrame=-1;stableSince=EditorApplication.timeSinceStartup;
         File.WriteAllText(D+"recording.txt","Output="+movie.OutputFile+"\nStarted="+recording);

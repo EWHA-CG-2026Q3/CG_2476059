@@ -40,6 +40,7 @@ public static class Final_SubmissionPolish
             else if(c.StartsWith("audit"))Audit();
             else if(c.StartsWith("windcheck"))BeginWindCheck();
             else if(c.StartsWith("tune"))Tune();
+            else if(c.StartsWith("inkfix"))InkFix();
             else if(c.StartsWith("clear-resolved")){typeof(Editor).Assembly.GetType("UnityEditor.LogEntries").GetMethod("Clear").Invoke(null,null);Status();}
         }catch(Exception e){File.WriteAllText(D+"error.txt",e.ToString());Debug.LogException(e);}
     }
@@ -58,6 +59,17 @@ public static class Final_SubmissionPolish
         var go=GameObject.Find(name);if(!go)go=GameObject.CreatePrimitive(type);
         go.name=name;go.transform.SetParent(parent,false);go.transform.localPosition=pos;go.transform.localScale=scale;go.GetComponent<Renderer>().sharedMaterial=mat;
         var col=go.GetComponent<Collider>();if(col)col.enabled=false;return go;
+    }
+    static void InkFix()
+    {
+        Guard();if(SceneManager.GetActiveScene().isDirty)throw new Exception("Preserve unsaved scene changes first");
+        var decal=G("Final_ObservationInkDecal").GetComponent<DecalProjector>();
+        decal.transform.position=new Vector3(-.10f,1.97f,1.39f);
+        decal.transform.rotation=Quaternion.Euler(90,0,-12);
+        decal.pivot=Vector3.zero;decal.size=new Vector3(.52f,.18f,.38f);decal.fadeFactor=1;
+        decal.material.SetColor("_PuddleColor",new Color(.025f,.065f,.055f,.94f));
+        decal.material.SetFloat("_Smoothness",.18f);EditorUtility.SetDirty(decal.material);
+        Save();Status();
     }
     static void Finish()
     {
