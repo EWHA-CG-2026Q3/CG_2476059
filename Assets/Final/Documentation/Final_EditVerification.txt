@@ -1,0 +1,9 @@
+Collector panels=8: vertices=128, triangles=64, UV=128, normals=128, tangents=128
+Collector panels=16: vertices=256, triangles=128, UV=256, normals=256, tangents=256
+Collector panels=12: vertices=192, triangles=96, UV=192, normals=192, tangents=192
+Inspector material preserved=True
+Mat_Final_WindVane: shader=Final/BlinnRim, shaderErrors=False, Base=Final_MetalBase, Normal=Final_MetalNormal, AO=Final_MetalAO
+Mat_Final_WindRecordDrum: shader=Final/FacetedToon, shaderErrors=False, Base=Final_MetalBase, Normal=Final_MetalNormal, AO=Final_MetalAO
+Drum triangles=48, tangents=120
+Native ProBuilder vertices=40, faces=10
+Vane parent=Mid_VaneStand, children=3

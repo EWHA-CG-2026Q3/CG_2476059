@@ -1,0 +1,6 @@
+Final_WindCollector: Center: (-1.08, 2.45, 2.06), Extents: (0.34, 0.34, 0.24); compass AABB intersection=False
+Final_CollectorFoot: Center: (-1.30, 1.89, 1.95), Extents: (0.11, 0.04, 0.15); compass AABB intersection=False
+Final_CollectorSupport: Center: (-1.30, 2.11, 1.95), Extents: (0.02, 0.20, 0.02); compass AABB intersection=False
+Final_CurvedWindChannel: Center: (-0.81, 2.33, 2.50), Extents: (0.39, 0.13, 0.20); compass AABB intersection=False
+Curve/drum AABB intersection=True
+Curve/drum conservative horizontal surface clearance=0.0774 (positive means separated; AABB can overlap without meshes touching)

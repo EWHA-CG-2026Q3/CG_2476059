@@ -1,0 +1,22 @@
+Play samples=298
+Strength=0.315..0.687
+Direction=-18.19..66.57
+NeedleY=0.090..0.434
+Camera displacement=2.954
+Scene=Assets/Final/Scenes/Final_WindPavilion.unity Play=True
+MissingScripts=0 InvalidMaterials=0
+Final_LampFoot vertices=88 triangles=80
+Final_CaseBrassEdge vertices=24 triangles=12
+Final_CurvedWindChannel vertices=325 triangles=576
+Final_CaseRecordSheets vertices=24 triangles=12
+Final_CollectorFootInlay vertices=24 triangles=12
+Final_LampShade vertices=88 triangles=80
+Final_LampStem vertices=88 triangles=80
+Final_CollectorSupport vertices=24 triangles=12
+Final_LampDiffuser vertices=515 triangles=768
+Final_WindCollector vertices=192 triangles=96
+Final_CollectorFoot vertices=24 triangles=12
+Final_ObservationCase_ProBuilder vertices=40 triangles=20
+Console errors/warnings/logs=0/0/0
+Wind=0.6159441 direction=-18.1934 storm=0.9162613
+VFX Final_WindDust_VFX: alive=10 culled=False
